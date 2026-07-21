@@ -24,17 +24,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0254_000.yaml, hash: 'sha256:7937f49575646899e08f7e5bdbaff856e6b33771fd791ed74c73d11333f34e66'}
+  - {seq: 0, filename: KR6j0254_000.yaml, hash: 'sha256:049b5362e5740a1cf1cd9131b2fa2dc8357765d25f4cdf50fdd57620dc7396e6'}
   - {seq: 1, filename: KR6j0254_001.yaml, hash: 'sha256:50402ad3e0c9e6319c1920c8183e37a77afbc6cb284a6952e335e1fc9761fb2e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0254_000.markers.yaml, hash: 'sha256:30780c7335e9ad2ddf6835c1b4ec6f77c5406c7f4033a8b326b963c5308b2360'}
+  - {seq: 0, role: markers, filename: assets/KR6j0254_000.markers.yaml, hash: 'sha256:28589208e3dfc4639db2b045c271408a9447bf5cfd143fc83dbef53589d25d3d'}
   - {seq: 1, role: markers, filename: assets/KR6j0254_001.markers.yaml, hash: 'sha256:5948936ae08d554f57a4942e07b6dcd917b3829bdbeff21e96417544da3767b2'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0254_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大明太宗文皇帝御製觀音讚
@@ -130,7 +130,7 @@ table_of_contents:
   label: 8 梵讚
   type: mulu
   level: 1
-hash: sha256:a450136deedecb9c7d463a0705602153c2e253ea7c48c96ffdd6b15effec59a6
+hash: sha256:0723792f2dd9772b524a2e0835ae7df39059f8a9578247cadbe7fb609cee1de9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

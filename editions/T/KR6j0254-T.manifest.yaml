@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0254_000-T.yaml, hash: 'sha256:2558fc783e346b1841cfdeb351c5907b7c43700625cbe421e4246a46d28b7224'}
+  - {seq: 0, filename: KR6j0254_000-T.yaml, hash: 'sha256:3e222c98ce9b06a19ff211f6b05e91b2eafb5e4b437ae9b545f387421e46e1d2'}
   - {seq: 1, filename: KR6j0254_001-T.yaml, hash: 'sha256:727bb5c068a717cd839ab2107bcd7d2c4e1cffd50352e1cee591d5776dce3bb5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0254_000-T.markers.yaml, hash: 'sha256:c58625f4ac8f96588477f230c720311cf3b7fe75ba5a707a4904620dbcbe4e15'}
+  - {seq: 0, role: markers, filename: assets/KR6j0254_000-T.markers.yaml, hash: 'sha256:fcbb51b30f69d5b58665561db990fe30a3fade2947341668f6c07f37fe38add0'}
   - {seq: 1, role: markers, filename: assets/KR6j0254_001-T.markers.yaml, hash: 'sha256:c8e3e6f4102c14e32325ed69cf8541cb7a41fab9ef16725cb49ee3f84133c214'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0254_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大明太宗文皇帝御製觀音讚
@@ -125,4 +125,4 @@ table_of_contents:
   label: 8 梵讚
   type: mulu
   level: 1
-hash: sha256:05db47a7d24998be9704b1cd662430f427d508a6748b78de68d261328b0c7a59
+hash: sha256:d6a67b17a09929dfc4d2136439f0094a089488fa688719dbf81e5042113434ce
